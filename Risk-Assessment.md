@@ -3,5 +3,5 @@ Risk Assessment
 | --- | --- | --- | --- | --- | --- | --- |
 | Data | Not receiving all data on time as we are dealing with many Resilience centers | The website will have data missing. | 50 | High | 2 | We have set two deadlines one week apart to allow some slack. On top of which a Director tuck charge of the process instead of a volunteer student. |
 | Language | There is a section that needs to be written in Arabic but non of us know the language | The website will have errors in the displayed information | 10 | Low | 4 | The data will come tagged and commented. We shall ask if there is someone that can review the information |
-| Requirements | Not understanding the requirements to their full extent.| 15 | Very High | 3 | Reacheck every requirement. If in doubt ASK! Acquire Full transparency | 
-
+| Requirements | Not understanding the requirements to their full extent.| The  website will be not satisfy the organization. | 15 | Very High | 3 | Reacheck every requirement. If in doubt ASK! Acquire Full transparency | 
+| Code | That the code will not be written in a modular and organized manner | It can effect the efficiency and understaning of the code by other people that will need to read it. | 25 | H | 4 | Plan code writing carefully. |    
