@@ -6,7 +6,8 @@ We will develop a website that will help guide the resilience centers.<br>
 The target users consist of 3 types: the general public, professional teams/volunteers and authorized users.
 
 **The site will contain:**
--	Relevant phone numbers, information and videos about the various resilience centers, hotlines, information for professional teams and volunteers, information to the general public, etc.
+-	Relevant phone numbers, information and videos about the various resilience centers, hotlines, information for 
+        professional teams and volunteers, information to the general public, etc.
 -	The site will store files that will be accessible to the general public.
 -	Aside for those there will be files, that will only be accessible to authorized users (using a shared user code).
 -	The site will allow a contact opportunity using a contact form.
