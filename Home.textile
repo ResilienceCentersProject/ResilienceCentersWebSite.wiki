@@ -1,9 +1,7 @@
-**Background related to the organization**
-
+**Background related to the organization**<br>
 The purpose of the organization is to provide a mental and emotional assistance to the public during times of crisis, and to help building a community resilience.
 
-**About the project**
-
+**About the project**<br>
 We will develop a website that will help to guide all the resilience centers.<br>
 The target users consist of 3 types: the general public, professional teams, therapists and volunteers.
 
