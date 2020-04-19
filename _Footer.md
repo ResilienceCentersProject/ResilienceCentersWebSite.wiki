@@ -4,7 +4,7 @@ The purpose of the organization is to provide a mental and emotional assistance 
 
 **About the project**
 
-We will develop a website that will help to guide all the resilience centers.
+We will develop a website that will help to guide all the resilience centers.<br>
 The target users consist of 3 types: the general public, professional teams, therapists and volunteers.
 
 **The site will contain:**
