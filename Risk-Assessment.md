@@ -6,5 +6,5 @@ Risk Assessment
 | Requirements | Not understanding the requirements to their full extent.| The  website will be not satisfy the organization. | 15 | Very High | 3 | Reacheck every requirement. If in doubt ASK! Acquire Full transparency | 
 | Code | That the code will not be written in a modular and organized manner | It can effect the efficiency and understaning of the code by other people that will need to read it. | 25 | High | 4 | Plan code writing carefully. |  
 | Implemententation | That we will not know how to implement some of the functionalities. | In the worst case the website will not serve its purpose. In the best case it won't matter. | 100 | Low-High | 1-3 | Prioritize. Start with the hardest. Work as a team. Ask for help if necessary. |
-| Data Security | That we will not provide satisfactory data security | Data leak, Vandilzation, hacking | 10 | High | 4 | As of now We have decided not to put an access link for donations. And all information on the website will be such that don't require advanced security.|  
+| Data Security | That we will not provide satisfactory data security | Data leak, Vandilzation, hacking | 5 | High | 4 | As of now We have decided not to put an access link for donations. And all information on the website will be such that don't require advanced security.|  
     
