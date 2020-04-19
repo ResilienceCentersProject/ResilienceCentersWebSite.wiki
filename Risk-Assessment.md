@@ -1,3 +1,3 @@
 ### Risk Assessment
-Nama | Prob (%) | Impact | Risk Code |  Mitigation Plan / Contingency Plan |
------|----------|--------|-----------|-------------------------------------|
+Risk        |Impact    |Prob (%) |Impact (L, M, H, VH) |Risk Code |Mitigation Plan / Contingency Plan |
+------------|----------|--------|-----------|-------------------------------------|
