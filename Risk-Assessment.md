@@ -5,5 +5,5 @@ Risk Assessment
 | Language | There is a section that needs to be written in Arabic but non of us know the language | The website will have errors in the displayed information | 10 | Low | 4 | The data will come tagged and commented. We shall ask if there is someone that can review the information |
 | Requirements | Not understanding the requirements to their full extent.| The  website will be not satisfy the organization. | 15 | Very High | 3 | Reacheck every requirement. If in doubt ASK! Acquire Full transparency | 
 | Code | That the code will not be written in a modular and organized manner | It can effect the efficiency and understaning of the code by other people that will need to read it. | 25 | High | 4 | Plan code writing carefully. |  
-| Implemententation | That we will not know how to implement some of the functionalities. | In the worst case the website will not serve its purpose. In the best case it won't matter. | 5 | Medium-High | 4 | Start with the hardest. Leave the easy part to the end. Ask for help |
+| Implemententation | That we will not know how to implement some of the functionalities. | In the worst case the website will not serve its purpose. In the best case it won't matter. | 5 | Medium-High | 4 | Start with the hardest- work as a team. Leave the easy part to the end. Ask for help |
     
