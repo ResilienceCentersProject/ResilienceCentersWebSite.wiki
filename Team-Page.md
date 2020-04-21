@@ -1,5 +1,5 @@
-Naomi Resnik - Team Leader
-Shmuel Eliasyan
-Matanya Jellinek
-Gal Elfersy
-Mayan Shaked - Contact
+Naomi Resnik - Team Leader<br/>
+Shmuel Eliasyan<br/>
+Matanya Jellinek<br/>
+Gal Elfersy<br/>
+Mayan Shaked - Contact<br/>
