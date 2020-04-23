@@ -7,7 +7,7 @@
   </ul>
   <h2></a>Team</h2>
   <ul>
-    <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Use-Cases">Team Members</a>
+    <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Team-Page">Team Members</a>
     </li>
   </ul>
   <h2></a>Requirements</h2>
