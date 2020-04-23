@@ -11,7 +11,7 @@
 |Actors | Authorized Users  |
 |Pre-conditions| User has entry code, and is now browsing any of the pages on site |
 |Basic Flow |   1. login button clicked<br/>   2. entry code is submitted<br/>   3. code verified as correct<br/>   4. access to files is permitted<br/>   5. user can access any of the folders and download the files inside|
-|Post-condition |Folders appear on screen|
+|Post-condition |Folders containing files by subject appear on screen|
 |Exception Flow<br/>(There may be changes)| 1. login button clicked<br/>2. entry code is submitted<br/>3. code is incorrect<br>4. alert warning appears|
 |Exception post-condition | User stays on current page|
 
