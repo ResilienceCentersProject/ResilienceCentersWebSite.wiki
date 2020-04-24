@@ -33,7 +33,7 @@
 | ------------- | ------------- |
 | Brief Description | This use case allows the general public to fill a form, which will be sent to the Coalition secretary's mail|
 | Actors  | General Public|
-| Pre-conditions | User and is now browsing any of the pages on site |
+| Pre-conditions | User is now browsing any of the pages on site |
 | Basic Flow<br/>(There may be changes) |   1. Contact-Us tag is clicked<br/>   2. Dropdown, textbox and send-button  appear on page<br/>   3. User selects topic using dropdown<br/>   4. User fills application form using textbox<br/>5. User clicks "SEND"|
 | Post condition<br/>(There may be changes)  |Confirmation message appears on the screen |
 | Exception Flow  | NON |
