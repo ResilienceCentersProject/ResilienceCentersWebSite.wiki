@@ -1,10 +1,10 @@
 **Organization Background**<br>
-The purpose of the organization is to provide a mental and emotional assistance to the public during times of crisis, and to help build the community resilience.
-
-(add here)
+The purpose of the Resilience Centers Organization is to provide a mental and emotional assistance to the public during times of crisis, and to help to assist a community resilience.
+Resilience Centers Organization is working in collaboration with the Israeli Trauma Coalition.
+Among the partners of the Resilience Centers Organization are the Ministry of Health, the Ministry of Welfare etc.
+Various Resilience Centers are scattered throughout the country, and additional centers may be built in the future.
 
 **Project Goal**<br>
-We will develop a website that will help guide the resilience centers.<br>
-The target users consist of 3 types: the general public, professional teams/volunteers and authorized users.
-
-(add here)
+We are intending to develop a website that will help the possible three types of users of the Resilience Centers Website: the general public, professional teams/volunteers and authorized users.
+The website will contain information about the Resilience Centers and their activities across the country, and will allow files to be downloaded for the professional teams. A certain part of the files will be accessible only to authorized users.
+  
