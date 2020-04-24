@@ -2,7 +2,7 @@
   <h3>The purpose of the organization is to provide a mental and emotional assistance to the public during times of crisis, and to help build the community resilience.</h3>
   <h2></a>Use cases</h2>
   <ul>
-    <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Use-Cases">Use Case And
+    <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Use-Cases-and-Templates">Use Case And
         Template</a></li>
   </ul>
   <h2></a>Team</h2>
