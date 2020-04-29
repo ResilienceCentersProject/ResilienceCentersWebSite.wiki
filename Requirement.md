@@ -10,5 +10,5 @@
 3.	The Information for the general public tag will contain information about trauma and personal coping techniques, videos for the general public, hotlines - telephone numbers.  
 4.	The Information for professional and volunteer staff tag will contain information about self-preservation, videos and files for download, volunteer information and techniques for personal and team coping.
 5.	Authorization Login button will contain downloadable materials.
-<p>Note: We may add or subtract some of the contents - hence, we define it as non-functional
 6.	The “Contact Us” Tag will contain an application form, which will be sent to the Coalition secretary's email. The tag will not contain phone numbers.
+<p>Note: We may add or subtract some of the contents - hence, we define it as non-functional
