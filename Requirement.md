@@ -4,6 +4,8 @@
 3.	Authorization will be done by a single shared login code.
 4.	The Resilience centers (by geographical area) available for access will be: Ashkelon, Sderot, Gaza envelope (4 centers), West Bank (4 centers), and the Bedouin sector. These areas will be accessible via dropdowns from the tag. 
 5.      A user that entered authorised seccsion with code will Autimatically be loged-out once he leaves the site.
+
+
 ###  Non-Functional Requirements
 1.	The Home Page tag will contain a brief summary and some general information about the site, a descriptive video, information about seminars, relevant links (to the Home Front Command website, relevant articles, donation link- if possible due to security reasons) and a phone number.
 2.	The Geographical Resilience Center Tag contains information about the center, links that are relevant to the region (to the Facebook page and relevant articles) and relevant regional telephone numbers.
