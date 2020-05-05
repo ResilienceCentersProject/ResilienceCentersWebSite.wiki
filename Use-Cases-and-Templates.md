@@ -31,10 +31,10 @@
 
 | Name  | Contact Us|
 | ------------- | ------------- |
-| Brief Description | This use case allows the general public to fill a form, which will be sent to the Coalition secretary's mail|
+| Brief Description | This use case allows the general public to fill a form, which will be sent to the Coalition secretary's email|
 | Actors  | General Public|
 | Pre-conditions | User is now browsing any of the pages on site |
 | Basic Flow<br/>|   1. Contact-Us tag is clicked<br/>   2. Dropdown, text-boxes and send-button  appear on page<br/> 3. User fills in name<br/> 4. User fills in phone-number<br/> 5. User fills in email address<br/>  3. User selects subject using dropdown<br/>   4.User fills in message content<br/>5. User clicks "SEND"|
-| Post condition<br/>(There may be changes)  |Confirmation message appears on the screen |
+| Post condition<br/> | Message is sent to Coalition secretary's email. Confirmation message appears on the screen |
 | Exception Flow  | NON |
 | Exception post-condition  | NON |
