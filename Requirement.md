@@ -13,9 +13,9 @@
 4.	The Information for professional and volunteer staff tag will contain information about self-preservation, videos and files for download, volunteer information and techniques for personal and team coping.
 5.	Authorization Login button will contain downloadable materials.
 6.	The “Contact Us” Tag will contain an application form, which will be sent to the Coalition secretary's email. The tag will not contain phone numbers.
-7.       User will be able to enter login code 5 times, then he will need to wait 5 minutes OR exit site and try again- this requirement is not critical. 
-8.       If a user fails to enter correct login code, a message will be displayed. Not an alert. The user will not need to press any "OK" buttons.
-9.       User will be asked to enter code only once while in website. All tags will remain accessable until he desides to log out. 
-10.      Entry code can be entered via a dialog box or main screen- Which ever way that is more comfortable for us.
+7. User will be able to enter login code 5 times, then he will need to wait 5 minutes OR exit site and try again- this requirement is not critical. 
+8. If a user fails to enter correct login code, a message will be displayed. Not an alert. The user will not need to press any "OK" buttons.
+9. User will be asked to enter code only once while in website. All tags will remain accessable until he desides to log out. 
+10. Entry code can be entered via a dialog box or main screen- Which ever way that is more comfortable for us.
  
 
