@@ -3,7 +3,7 @@
 2.	The site’s contents will be written in Hebrew. The contents of the Bedouin Society Center will be written in Arabic.
 3.	Authorization will be done by a single shared login code.
 4.	The Resilience centers (by geographical area) available for access will be: Ashkelon, Sderot, Gaza envelope (4 centers), West Bank (4 centers), and the Bedouin sector. These areas will be accessible via dropdowns from the tag. 
-5.      A user that entered authorised seccsion with code will Autimatically be loged-out once he leaves the site.
+5. A user that entered authorised seccsion with code will Autimatically be loged-out once he leaves the site.
 
 
 ###  Non-Functional Requirements
