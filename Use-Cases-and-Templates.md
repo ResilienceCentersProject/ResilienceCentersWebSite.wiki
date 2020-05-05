@@ -11,8 +11,8 @@
 |Actors | Authorized Users  |
 |Pre-conditions| User has entry code, and is now browsing any of the pages on site |
 |Basic Flow |   1. login button clicked<br/>   2. entry code is submitted<br/>   3. code verified as correct<br/>   4. access to files is permitted<br/>   5. user can access any of the folders and download the files inside|
-|Post-condition |Folders containing files by subject appear on screen|
-|Exception Flow<br/>(There may be changes)| 1. login button clicked<br/>2. entry code is submitted<br/>3. code is incorrect<br>4. alert warning appears|
+|Post-condition |Folders containing files by subject appear on screen. User can navigate between tags and is still loged in. User can log-out manually or when exiting site.|
+|Exception Flow| 1. login button clicked<br/>2. entry code is submitted<br/>3. code is incorrect<br>4. warning message appears|
 |Exception post-condition | User stays on current page|
 
 ***
@@ -34,7 +34,7 @@
 | Brief Description | This use case allows the general public to fill a form, which will be sent to the Coalition secretary's mail|
 | Actors  | General Public|
 | Pre-conditions | User is now browsing any of the pages on site |
-| Basic Flow<br/>(There may be changes) |   1. Contact-Us tag is clicked<br/>   2. Dropdown, textbox and send-button  appear on page<br/>   3. User selects topic using dropdown<br/>   4. User fills application form using textbox<br/>5. User clicks "SEND"|
+| Basic Flow<br/>|   1. Contact-Us tag is clicked<br/>   2. Dropdown, text-boxes and send-button  appear on page<br/> 3. User fills in name<br/> 4. User fills in phone-number<br/> 5. User fills in email address<br/>  3. User selects subject using dropdown<br/>   4.User fills in message content<br/>5. User clicks "SEND"|
 | Post condition<br/>(There may be changes)  |Confirmation message appears on the screen |
 | Exception Flow  | NON |
 | Exception post-condition  | NON |
