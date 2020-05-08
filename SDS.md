@@ -23,7 +23,7 @@ Generaly speeking we will store the differet files using their location, name of
 Each folder will have id's from 0-n.
 <br/>
 <br/>
-####For illustration:  
+<b>For illustration:<b/>  
 | app-location | folder-name | file-name | id |
 | --- | --- | --- | --- |
 |public-info|folder x|file a|0|
