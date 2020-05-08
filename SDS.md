@@ -32,5 +32,6 @@ For illustration:
 |login|folder x|file a|0|
 |login|folder x|file b|1|
 |login|folder y|file a|0|
+<br/>
 A file will be retrieved using: app-location/folder-name/id
 
