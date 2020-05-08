@@ -17,10 +17,10 @@ For illustration:
 | --- | --- | --- | --- |
 |public-info|folder x|file a|0|
 |public-info|folder x|file b|1|
-|team-info|folder y|file a|0|
-|login|folder z|file a|0|
-|login|folder z|file b|1|
-|login|folder w|file a|0|
+|team-info|folder x|file a|0|
+|login|folder x|file a|0|
+|login|folder x|file b|1|
+|login|folder y|file a|0|
 
 ## Detailed Design
 ![lowLevelpic](https://user-images.githubusercontent.com/63553356/81382632-5e43d300-9117-11ea-8d30-887d26e6b093.jpeg)
