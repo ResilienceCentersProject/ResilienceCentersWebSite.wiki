@@ -16,12 +16,12 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <br/>
 <br/>
 ### Reconstructing:
-<br/>
 <b>Goals</b>
 * The components and services will be defined in such a way that will be modular and reusable.
 * Any change that will need to be made will occur in a minimal amount of places. 
 * Functionalities that are reused will be specified as a service.
 * Content that changes constantly will be stored in such a way that will be accessible to the pro gamer next in line.
+<br/>
 <b>Components:</b>
 * app- will contain the features listed in class Pages.
 * home-page
@@ -44,7 +44,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * folders will route to files and will inform it which of the which of the files it must display.
 * Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
 * login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
-<br/>
+
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
 The database will be used to store files- pdf, pictures and some clips. There will be one passWord to store and one email.
