@@ -39,15 +39,15 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <br/>
 
 <b>Services:</b>
-* * data-base service
-* * local-data service
+* data-base service
+* local-data service
 <br/>
 
 <b>Communication:</b>
-* *  center-by-location will route to center-info and will inform it which of the centers it must display.
-* *  folders will route to files and will inform it which of the which of the files it must display.
-* *  Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
-* *  login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
+* Center-by-location will route to center-info and will inform it which of the centers it must display.
+* Folders will route to files and will inform it which of the which of the files it must display.
+* Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
+* Login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
 
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
