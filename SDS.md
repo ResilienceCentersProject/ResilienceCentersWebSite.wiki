@@ -7,6 +7,7 @@
 ![lowLevelpic](https://user-images.githubusercontent.com/63553356/81382632-5e43d300-9117-11ea-8d30-887d26e6b093.jpeg)
 <br/>
 We will be building our site using Angular- which is structured using components, services and modules. As we are not familier with the invirement and had a hard time planning we desided to illustrate it using OOD wich we are familier with and translate the outcome to the stucture we will be working with.\
+<br/>
 <b>Explaining the diagram</b>
 The attributes of the class represent the elements of the page, the functions of the class represent the required actions on the page.\
 There are 2 types of users: Authorized users (password holders) and unauthorized users (with no password). Therefore, the authorized users class inherits from the general user class and adds a password attribute.\
@@ -23,27 +24,27 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * Content that changes constantly will be stored in such a way that will be accessible to the pro gamer next in line.
 <br/>
 <b>Components:</b>
-*  app- will contain the features listed in class Pages.
-*  home-page
-*  team-info
-*  public-info
-*  login
-*  contact-us
-*  folders
-*  files
-*  center-by-location
-*  center-info
-*  page-not-found
+*   app- will contain the features listed in class Pages.
+*   home-page
+*   team-info
+*   public-info
+*   login
+*   contact-us
+*   folders
+*   files
+*   center-by-location
+*   center-info
+*   page-not-found
 <br/>
 <b>Services:</b>
-* data-base service
-* local-data service
+*  data-base service
+*  local-data service
 <br/>
 <b>Communication:</b>
-* center-by-location will route to center-info and will inform it which of the centers it must display.
-* folders will route to files and will inform it which of the which of the files it must display.
-* Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
-* login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
+*  center-by-location will route to center-info and will inform it which of the centers it must display.
+*  folders will route to files and will inform it which of the which of the files it must display.
+*  Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
+*  login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
 
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
