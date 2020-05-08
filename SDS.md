@@ -24,21 +24,21 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * Content that changes constantly will be stored in such a way that will be accessible to the pro gamer next in line.
 <br/>
 <b>Components:</b>
-*   app- will contain the features listed in class Pages.
-*   home-page
-*   team-info
-*   public-info
-*   login
-*   contact-us
-*   folders
-*   files
-*   center-by-location
-*   center-info
-*   page-not-found
+* app- will contain the features listed in class Pages.
+* home-page
+* team-info
+* public-info
+* login
+* contact-us
+* folders
+* files
+* center-by-location
+* center-info
+* page-not-found
 <br/>
 <b>Services:</b>
-*  data-base service
-*  local-data service
+* data-base service
+* local-data service
 <br/>
 <b>Communication:</b>
 *  center-by-location will route to center-info and will inform it which of the centers it must display.
