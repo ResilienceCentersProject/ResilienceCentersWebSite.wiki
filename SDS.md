@@ -3,8 +3,24 @@
 ## High Level Architecture
 ![HighLevelpic](https://user-images.githubusercontent.com/63553356/81382028-5fc0cb80-9116-11ea-9f18-3be258e59378.png)
 <br/>
+### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
+The database will be used to store files- pdf, pictures and some clips. There will be one passWord to store and one email.
+Since we havent yet got the data from the organization (one of the risks came true) and we have yet see the amounts and the actuall data we felt it onwise to plan a specific structure.
 <br/>
+Generaly speeking we will store the differet files using their location, name of folder, name and a given sequential Id.
+Each folder will have id's from 0-n.
+<br/>
+For illustration:  
+<br/>
+| app-location | folder-name | file-name | id |
+| --- | --- | --- |
+|public-info|folder x|file a|0|
+|public-info|folder x|file b|1|
+|team-info|folder y|file a|0|
+|login|folder z|file a|0|
+|login|folder z|file b|1|
+|login|folder w|file a|0|
 
 ## Detailed Design
 ![lowLevelpic](https://user-images.githubusercontent.com/63553356/81382632-5e43d300-9117-11ea-8d30-887d26e6b093.jpeg)
