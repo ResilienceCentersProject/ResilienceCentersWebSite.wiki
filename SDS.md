@@ -15,7 +15,8 @@ When switching from one page to another, only the main content of the page will 
 Some pages of the site will have folders that contain files. Therefore, in the diagram, some of the classes are consisted of the class Files.
 <br/>
 <br/>
-###Reconstructing:
+### Reconstructing:
+<br/>
 <b>Goals</b>
 * The components and services will be defined in such a way that will be modular and reusable.
 * Any change that will need to be made will occur in a minimal amount of places. 
