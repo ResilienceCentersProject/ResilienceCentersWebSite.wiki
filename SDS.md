@@ -14,7 +14,7 @@ Each folder will have id's from 0-n.
 For illustration:  
 <br/>
 | app-location | folder-name | file-name | id |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 |public-info|folder x|file a|0|
 |public-info|folder x|file b|1|
 |team-info|folder y|file a|0|
