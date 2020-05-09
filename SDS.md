@@ -6,7 +6,7 @@
 ## Detailed Design
 ![lowLevelpic](https://user-images.githubusercontent.com/63553356/81382632-5e43d300-9117-11ea-8d30-887d26e6b093.jpeg)
 <br/>
-We will be building our site using Angular- which is structured using components, services and modules. As we are not familier with the invirement and had a hard time planning we desided to illustrate it using OOD wich we are familier with and translate the outcome to the stucture we will be working with.\
+We will be building our site using Angular- which is structured using components, services and modules. As we are not familier with the invirement and had a hard time planning we desided to illustrate it using OOD, wich we are familier with, and translate the outcome to the stucture we will be working with.\
 <br/>
 <b>Explaining the diagram:</b><br/>
 The attributes of the class represent the elements of the page, the functions of the class represent the required actions on the page.\
