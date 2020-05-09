@@ -8,7 +8,7 @@
 <br/>
 We will be building our site using Angular- which is structured using components, services and modules. As we are not familier with the invirement and had a hard time planning we desided to illustrate it using OOD wich we are familier with and translate the outcome to the stucture we will be working with.\
 <br/>
-<b>Explaining the diagram</b>
+<b>Explaining the diagram:</b><br/>
 The attributes of the class represent the elements of the page, the functions of the class represent the required actions on the page.\
 There are 2 types of users: Authorized users (password holders) and unauthorized users (with no password). Therefore, the authorized users class inherits from the general user class and adds a password attribute.\
 All the pages in the site will have the same frame, which includes logo, navbar and links.\
