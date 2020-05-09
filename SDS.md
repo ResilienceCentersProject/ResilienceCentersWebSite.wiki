@@ -21,33 +21,33 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * The components and services will be defined in such a way that will be modular and reusable.
 * Any change that will need to be made will occur in a minimal amount of places. 
 * Functionalities that are reused will be specified as a service.
-* Content that changes constantly will be stored in such a way that will be accessible to the pro gamer next in line.
+* Content that changes constantly will be stored in such a way that will be accessible to the programer next in line.
 <br/>
 
 <b>Components:</b>
 * app- will contain the features listed in class Pages
-* home-page
+* home-page 
 * team-info
 * public-info
 * login
 * contact-us
-* folders
-* files
-* center-by-location
+* folders - a component that will be used by team-info, public-info and login
+* files - a component that will be accessed once a folder is clicked.
+* center-by-location - a componant that will serve as a router to the correct center-info 
 * center-info
-* page-not-found
+* page-not-found - a component that will come alive once a path is not recognized.
 <br/>
 
 <b>Services:</b>
-* data-base service
-* local-data service
+* data-base service - will contain all functions that interact with the database.
+* local-data service - will contain all functions that interact with the localy stored data.
 <br/>
 
 <b>Communication:</b>
 * Center-by-location will route to center-info and will inform it which of the centers it must display.
-* Folders will route to files and will inform it which of the which of the files it must display.
-* Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to what infomation it must display.
-* Login will have to pass global information of withere or not a user is loged in (global but not accesable to random user).
+* Folders will route to files and will inform it which of the files it must display.
+* Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to which folders it must display.
+* Login will have to inform the app component when a user is loged in and when he is loged out.
 
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
