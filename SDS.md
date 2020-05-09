@@ -17,7 +17,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <br/>
 <br/>
 ### Reconstructing:
-<b>Goals</b>
+<b>Goals:</b>
 * The components and services will be defined in such a way that will be modular and reusable.
 * Any change that will need to be made will occur in a minimal amount of places. 
 * Functionalities that are reused will be specified as a service.
