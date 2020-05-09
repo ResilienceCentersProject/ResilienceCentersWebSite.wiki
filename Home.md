@@ -15,3 +15,9 @@
     <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Requirement">Project
         Requirements</a></li>
   </ul>
+ <h2></a>Software Design Specifications</h2>
+ <ul>
+    <li><a href="https://github.com/ResilienceCentersProject/ResilienceCentersWebSite/wiki/Requirement">Project
+        Requirements</a></li>
+  </ul>
+
