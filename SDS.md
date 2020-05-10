@@ -52,7 +52,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
 The database will be used to store files- pdf, pictures and some clips. There will be one password to store and one email.
-As there are many resilieance centers and only one component to represent them (to keep the site generic) we will create a generic HTML structure for the diffrent centers and load the content from localy (in order to allow accessibility) stored JSON file. 
+As there are many resilieance centers and only one component to represent them (to keep the site generic) we will create a generic HTML structure for the diffrent centers and load the content from a JSON file. 
 <br/>
 <br/>
 Generally speaking we will store the different files using their location, name of folder, name and a given sequential Id.
