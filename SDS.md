@@ -45,6 +45,18 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <br/>
 
 <b>Communications:</b>
+<br/>
+For the home-page, team-info, public-info, center-by-location and authorized-zone tags:
+![loading_pics_and_clips](https://user-images.githubusercontent.com/63553356/81735607-f89c7180-949d-11ea-87e9-365b3444af6f.png)
+For the center-by-location tag:
+![load_center_text_info](https://user-images.githubusercontent.com/63553356/81735546-df93c080-949d-11ea-99ea-de205f16e6df.png)
+For the team-info, authorized-zone and public-info tags:
+![load_folders_and_files](https://user-images.githubusercontent.com/63553356/81735584-ede1dc80-949d-11ea-8793-62b6d80c2e51.png)
+For the authorized-zone tag:
+![authorization](https://user-images.githubusercontent.com/63553356/81735378-a4918d00-949d-11ea-8688-c7c45467cc0a.png)
+For the contact-us tag:
+![contact_us](https://user-images.githubusercontent.com/63553356/81735502-ce4ab400-949d-11ea-811c-cf544bd9150a.png)
+
 <!--* Center-by-location will route to center-info and will inform it which of the centers it must display.
 * Folders will route to files and will inform it which of the files it must display.
 * Team-info, public-info and authorized-zone will have the folders component nested in them and will need to pass informations to folders as to which folders it must display.
