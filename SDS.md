@@ -47,19 +47,19 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <b>Communications:</b>
 <br/>
 ![loading_pics_and_clips](https://user-images.githubusercontent.com/63553356/81735607-f89c7180-949d-11ea-87e9-365b3444af6f.png)
-This sequence diagram is relevant for application: team-info, public-info, home-page and center-info.
+This sequence diagram is relevant for application: team-info, public-info, home-page and center-info components.
 <br/>
 <br/>
 ![load_center_text_info](https://user-images.githubusercontent.com/63553356/81735546-df93c080-949d-11ea-99ea-de205f16e6df.png)
-This sequence diagram reviels the communication between application - center-by-location to the different centers.
+This sequence diagram reviels the communication between application - center-by-location component to the different centers.
 <br/>
 <br/>
 ![load_folders_and_files](https://user-images.githubusercontent.com/63553356/81735584-ede1dc80-949d-11ea-8793-62b6d80c2e51.png)
-This sequence diagram reviels the communication pattern of the application: team-info, public-info and authorized zone which all contain folders.
+This sequence diagram reviels the communication pattern of the application: team-info, public-info and authorized-zone components which all contain folders.
 <br/>
 <br/>
 ![authorization](https://user-images.githubusercontent.com/63553356/81735378-a4918d00-949d-11ea-8688-c7c45467cc0a.png)
-This sequence diagram reviels the communication pattern of the application - authorized-zone which displays folders if user enters currect password.
+This sequence diagram reviels the communication pattern of the application - authorized-zone component which displays folders if user enters currect password.
 <br/>
 <br/>
 ![contact_us](https://user-images.githubusercontent.com/63553356/81735502-ce4ab400-949d-11ea-811c-cf544bd9150a.png)
