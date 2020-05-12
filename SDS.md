@@ -46,7 +46,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 
 <b>Communications:</b>
 <br/>
-For the home-page, team-info, public-info, center-by-location and authorized-zone tags:
+This sequence diagram is relvent for team-info, public-info, home-page and center-info:
 ![loading_pics_and_clips](https://user-images.githubusercontent.com/63553356/81735607-f89c7180-949d-11ea-87e9-365b3444af6f.png)
 For the center-by-location tag:
 ![load_center_text_info](https://user-images.githubusercontent.com/63553356/81735546-df93c080-949d-11ea-99ea-de205f16e6df.png)
