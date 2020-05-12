@@ -31,7 +31,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * public-info
 * authorized-zone
 * contact-us
-* folders - a component that will be used by team-info, public-info and login
+* folders - a component that will be used by team-info, public-info and authorized-zone
 * files - a component that will be accessed once a folder is clicked.
 * center-by-location - a componant that will serve as a router to the correct center-info 
 * center-info
@@ -46,16 +46,20 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 
 <b>Communications:</b>
 <br/>
-This sequence diagram is relvent for team-info, public-info, home-page and center-info:
 ![loading_pics_and_clips](https://user-images.githubusercontent.com/63553356/81735607-f89c7180-949d-11ea-87e9-365b3444af6f.png)
-For the center-by-location tag:
+This sequence diagram is relevant for application: team-info, public-info, home-page and center-info.
+<br/>
 ![load_center_text_info](https://user-images.githubusercontent.com/63553356/81735546-df93c080-949d-11ea-99ea-de205f16e6df.png)
-For the team-info, authorized-zone and public-info tags:
+This sequence diagram reviels the communication between application - center-by-location to the different centers.
+<br/>
 ![load_folders_and_files](https://user-images.githubusercontent.com/63553356/81735584-ede1dc80-949d-11ea-8793-62b6d80c2e51.png)
-For the authorized-zone tag:
+This sequence diagram reviels the communication pattern of the application: team-info, public-info and authorized zone which all contain folders.
+<br/>
 ![authorization](https://user-images.githubusercontent.com/63553356/81735378-a4918d00-949d-11ea-8688-c7c45467cc0a.png)
-For the contact-us tag:
+This sequence diagram reviels the communication pattern of the application - authorized-zone which displays folders if user enters currect password.
+<br/>
 ![contact_us](https://user-images.githubusercontent.com/63553356/81735502-ce4ab400-949d-11ea-811c-cf544bd9150a.png)
+This sequence diagram display the information passage from the application- contact-us component once the user submits the form.
 
 <!--* Center-by-location will route to center-info and will inform it which of the centers it must display.
 * Folders will route to files and will inform it which of the files it must display.
