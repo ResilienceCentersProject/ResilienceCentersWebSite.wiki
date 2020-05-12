@@ -46,6 +46,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 
 <b>Communications:</b>
 <br/>
+<br/>
 ![loading_pics_and_clips](https://user-images.githubusercontent.com/63553356/81735607-f89c7180-949d-11ea-87e9-365b3444af6f.png)
 This sequence diagram is relevant for application: team-info, public-info, home-page and center-info components.
 <br/>
