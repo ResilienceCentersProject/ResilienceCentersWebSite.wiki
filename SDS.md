@@ -29,7 +29,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * home-page 
 * team-info
 * public-info
-* login
+* authorized-zone
 * contact-us
 * folders - a component that will be used by team-info, public-info and login
 * files - a component that will be accessed once a folder is clicked.
@@ -41,13 +41,18 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 <b>Services:</b>
 * data-base service - will contain all functions that interact with the database.
 * local-data service - will contain all functions that interact with the localy stored data.
+* email service - will contain all functions that send and verify the sending of the contact-us form.
 <br/>
 
 <b>Communication:</b>
 * Center-by-location will route to center-info and will inform it which of the centers it must display.
 * Folders will route to files and will inform it which of the files it must display.
-* Team-info, public-info and login will have the folders component nested in them and will need to pass informations to folders as to which folders it must display.
-* Login will have to inform the app component when a user is loged in and when he is loged out.
+* Team-info, public-info and authorized-zone will have the folders component nested in them and will need to pass informations to folders as to which folders it must display.
+* The app component will allow the authorized component to be displayed once the pass word is given correctly. It will verify the password by connecting to the data-base service that will communicate the data-base that will allow the verifacation of the password by passing information back.
+* Contact-us will communicate with the email service that will verify in turn that the form was successfully sent.
+* Folders will communicate with the local-data service and display the names of the folders it must display.
+* Files will communicate with the data-base service that will communicate the database. In turn the service will retrieve the data and send it to the Files component.
+* The team-info, public-info, home-page and center-info will communicate with the data-base service that will retrieve pictures and clips that are to be displayed in the components. 
 
 ### Data Base
 The database we will use will be Firebase, and it will serve as a storage location and to execute authentication.
