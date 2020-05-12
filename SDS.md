@@ -51,6 +51,8 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * The app component will allow the authorized component to be displayed once the pass word is given correctly. It will verify the password by connecting to the data-base service that will communicate the data-base that will allow the verifacation of the password by passing information back.
 * Contact-us will communicate with the email service that will verify in turn that the form was successfully sent.
 * Folders will communicate with the local-data service and display the names of the folders it must display.
+* Center-by-location will communicate with the local-data service and display the names of the center it must display.
+* Center-Info will communicate with the local-data service and display the text contnet JSON file relivent to the chosen center.
 * Files will communicate with the data-base service that will communicate the database. In turn the service will retrieve the data and send it to the Files component.
 * The team-info, public-info, home-page and center-info will communicate with the data-base service that will retrieve pictures and clips that are to be displayed in the components. 
 
