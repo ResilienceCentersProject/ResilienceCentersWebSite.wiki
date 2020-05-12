@@ -44,7 +44,7 @@ Some pages of the site will have folders that contain files. Therefore, in the d
 * email service - will contain all functions that send and verify the sending of the contact-us form.
 <br/>
 
-<b>Communication:</b>
+<b>Communications:</b>
 <!--* Center-by-location will route to center-info and will inform it which of the centers it must display.
 * Folders will route to files and will inform it which of the files it must display.
 * Team-info, public-info and authorized-zone will have the folders component nested in them and will need to pass informations to folders as to which folders it must display.
