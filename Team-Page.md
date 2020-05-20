@@ -3,5 +3,5 @@ Our group includes two female-students and three male-student, all studying soft
 Gal Elfersy<br/>
 Shmuel Eliasyan<br/>
 Matanya Jellinek<br/>
-Naomi Resnik - Team Leader<br/>
+Naomi Resnik<br/>
 Mayan Shaked - Contact coordinator<br/>
